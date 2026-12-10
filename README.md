@@ -28,9 +28,7 @@ A planilha do desafio traz cada campo em duas versões, crua e sanitizada. Antes
 - **Colunas:** fiquei só com o ID e as colunas sanitizadas.
 - **Preço:** converti para o formato contábil.
 - **Ano:** converti para número.
-- **Registros INVALID:** escrevi uma nova regra no `schema.md` para tentar recuperar parte dos registros que tinham ficado como INVALID. [Descreva a regra em uma frase.]
-
-Enviei para a IA a planilha sanitizada e a versão já com a regra nova aplicada.
+- **Registros INVALID:** escrevi uma nova regra no `schema.md` para tentar recuperar parte dos registros que tinham ficado como INVALID. Ela relê o valor original e, quando dia e mês na ordem declarada não formam uma data válida, testa a ordem invertida (por exemplo, 2024/15/07 vira 2024-07-15). A regra nunca ajusta dias fora do intervalo (2024-02-30 continua INVALID), não mexe em meses escritos por extenso e não apaga nenhum registro. Resultado: 3 datas foram recuperadas e 21 continuaram INVALID.
 
 Também escrevi as regras de classificação abaixo, que revisei com a ajuda do Claude. No próprio dashboard, os dados recebem mais três tratamentos:
 
