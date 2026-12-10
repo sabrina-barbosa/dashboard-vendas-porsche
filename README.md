@@ -2,8 +2,6 @@
 
 Dashboard interativo em HTML com 100 vendas de carros Porsche em concessionárias dos Estados Unidos. Fiz este projeto para o desafio da **Aceleração: AI Reports com Excel, GPT Agents e Claude Code (2º semestre)**, da DIO com o Santander Open Academy. O desafio era transformar uma planilha de vendas num dashboard publicado na web, guiado por perguntas de negócio.
 
-![Dashboard sem filtros](preview.png)
-
 *Exemplo de filtro aplicado (família 911): o painel passa a mostrar 23 das 100 vendas, e indicadores e gráficos se atualizam na hora.*
 
 ![Dashboard com o filtro de família 911](filtro-exemplo.png)
@@ -99,7 +97,6 @@ O dashboard é um único arquivo HTML, com os dados embutidos. Ele não depende 
 
 ```
 ├── index.html          # dashboard (dados embutidos no próprio arquivo)
-├── preview.png         # print do dashboard sem filtros
 ├── filtro-exemplo.png  # print com o filtro de família 911 aplicado
 └── README.md
 ```
